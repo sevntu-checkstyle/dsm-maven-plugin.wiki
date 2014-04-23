@@ -4,6 +4,7 @@ After you finish all changes, that you want to push you have to do few steps:
 [How to config GPG and sign artifact](https://github.com/sabaka/dsm-maven-plugin/wiki/How-to-config-GPG-and-sign-artifact-with-it)
 
 2) Edit your ~/.m2/settings.xml
+
 ```<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0
@@ -24,8 +25,11 @@ After you finish all changes, that you want to push you have to do few steps:
 </settings>```
 
 Now, after run:
+
 ```mvn deploy```
+
 your snapshot will be placed in snapshot repository. You may do some tests. For this you should add
+
 ```<pluginRepositories>
     <pluginRepository>
       <id>snapshots</id>
@@ -38,12 +42,15 @@ to your project pom.xml. Also add section with plugin (version should be current
 3) After you tested plugin you may do stable release and push it to central.
 
 Run 
+
 ```mvn clean install```
+
 It asks you for the passphrase.
 
 After it has been finished in target folder you can find pom, jars and sign files.
 
 Now you should create bundle:
+
 ```jar -cvf dsm-maven-plugin-bundle.jar dsm-maven-plugin-2.1.pom dsm-maven-plugin-2.1.pom.asc dsm-maven-plugin-2.1.jar dsm-maven-plugin-2.1.jar.asc dsm-maven-plugin-2.1-javadoc.jar dsm-maven-plugin-2.1-javadoc.jar.asc dsm-maven-plugin-2.1-sources.jar dsm-maven-plugin-2.1-sources.jar.asc```
 
 Now you can upload it to central. For this go to [Sonytype OSS](https://oss.sonatype.org/)
