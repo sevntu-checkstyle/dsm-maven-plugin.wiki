@@ -4,7 +4,6 @@ After you finish all changes, that you want to push you have to do few steps:
 [How to config GPG and sign artifact](https://github.com/sabaka/dsm-maven-plugin/wiki/How-to-config-GPG-and-sign-artifact-with-it)
 
 2) Edit your ~/.m2/settings.xml
-
 ```<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0
