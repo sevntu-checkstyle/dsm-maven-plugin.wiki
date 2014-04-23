@@ -1,4 +1,5 @@
 After you finish all changes, that you want to push you have to do few steps:
+
 1) You need gpg-key.
 
 [How to config GPG and sign artifact](https://github.com/sabaka/dsm-maven-plugin/wiki/How-to-config-GPG-and-sign-artifact-with-it)
