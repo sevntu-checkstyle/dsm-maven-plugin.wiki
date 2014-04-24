@@ -55,7 +55,7 @@ If you use maven project you may use maven-source-plugin and maven-javadoc-plugi
 
 ```
 
-If not - do it manually.
+If not - make it manually.
 
 [How to sign files with gpg to create asc files.](https://github.com/sabaka/dsm-maven-plugin/wiki/How-to-config-GPG-and-sign-artifact-with-it)
 
@@ -65,13 +65,19 @@ Now you can create bundle.
 jar -cvf bundle.jar project-1.0.pom project-1.0.pom.asc project-1.0.jar project-1.0.jar.asc project-1.0-javadoc.jar project-1.0-javadoc.jar.asc project-1.0-sources.jar project-1.0-sources.jar.asc
 ```
 
-After that you should uploud it to sonytype repository. Go to [https://oss.sonatype.org/](https://oss.sonatype.org/), login (right top angle) with your sonatype jira accaunt. 
+After that you should uploud it to sonytype repository. Go to [https://oss.sonatype.org/](https://oss.sonatype.org/), login (right top angle) with your sonatype jira accaunt.
+
 [here will placed picture]
-Select staging uploud.
+
+Select staging upload.
+
 [here will placed picture]
-Uploud Mode: Artifact bundle.
+
+Upload Mode: Artifact bundle.
+
 [here will placed picture]
-And press Uploud bundle.
+
+And press Upload bundle.
 
 Now create ticket on [Sonatype Jira](https://issues.sonatype.org/secure/Dashboard.jspa) into OSSRH section.
 Finished. Wait a few hours and artifact will be avaliable in central.
