@@ -67,15 +67,15 @@ jar -cvf bundle.jar project-1.0.pom project-1.0.pom.asc project-1.0.jar project-
 
 After that you should uploud it to sonytype repository. Go to [https://oss.sonatype.org/](https://oss.sonatype.org/), login (right top angle) with your sonatype jira accaunt.
 
-![[here will placed picture]](https://github.com/sabaka/dsm-maven-plugin/blob/wikiResources/screens/login.png)
+![login pigture](http://s52.radikal.ru/i135/1404/89/c1c9dee89e5e.png)
 
 Select staging upload.
 
-[here will placed picture]
+![Upload picture](http://s019.radikal.ru/i603/1404/41/e84766c121a0.png)
 
 Upload Mode: Artifact bundle.
 
-[here will placed picture]
+![Uploading bundle](http://s43.radikal.ru/i101/1404/93/43af03525cda.png)
 
 And press Upload bundle.
 
