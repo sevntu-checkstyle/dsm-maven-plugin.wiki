@@ -57,7 +57,7 @@ If you use maven project you may use maven-source-plugin and maven-javadoc-plugi
 
 If not - make it manually.
 
-[How to sign files with gpg to create asc files.](https://github.com/sabaka/dsm-maven-plugin/wiki/How-to-config-GPG-and-sign-artifact-with-it)
+[How to sign files with gpg to create asc files.](https://github.com/sevntu-checkstyle/dsm-maven-plugin/wiki/How-to-config-GPG-and-sign-artifact-with-it)
 
 Now you can create bundle.
 
