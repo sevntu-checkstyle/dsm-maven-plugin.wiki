@@ -65,7 +65,7 @@ jar -cvf dsm-maven-plugin-bundle.jar dsm-maven-plugin-2.1.pom dsm-maven-plugin-2
 ```
 
 Now you can upload it to central. For this go to [Sonytype OSS](https://oss.sonatype.org/)
-Login with sevntu_checkstyle [sonatype jira](https://issues.sonatype.org/secure/Dashboard.jspa) account:
+Login with sevntu_checkstyle (ask Roman Ivanov for password) [sonatype jira](https://issues.sonatype.org/secure/Dashboard.jspa) account:
 
 ![login picture](https://cloud.githubusercontent.com/assets/1004134/3003130/3ea774f0-dd4c-11e3-9a6b-8866fc949802.png)
 
