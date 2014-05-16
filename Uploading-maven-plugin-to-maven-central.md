@@ -67,18 +67,18 @@ jar -cvf dsm-maven-plugin-bundle.jar dsm-maven-plugin-2.1.pom dsm-maven-plugin-2
 Now you can upload it to central. For this go to [Sonytype OSS](https://oss.sonatype.org/)
 Login with your sonatype jira account:
 
-![login picture](http://s52.radikal.ru/i135/1404/89/c1c9dee89e5e.png)
+![login picture](https://cloud.githubusercontent.com/assets/1004134/3003130/3ea774f0-dd4c-11e3-9a6b-8866fc949802.png)
 
 Select Staging Upload
 
-![Select upload picture](http://s019.radikal.ru/i603/1404/41/e84766c121a0.png)
+![Select upload picture](https://cloud.githubusercontent.com/assets/1004134/3003132/3ea8490c-dd4c-11e3-84ef-1fd1e33eb7a9.png)
 
 Select Artifact Bundle in Uploading mode
 
-![uploading picture](http://s43.radikal.ru/i101/1404/93/43af03525cda.png)
+![uploading picture](https://cloud.githubusercontent.com/assets/1004134/3003129/3ea76096-dd4c-11e3-8fab-6aada294d392.png)
 
 Select your bundle and upload it.
 If you do it first time - create ticket on [Sonatype jira](https://issues.sonatype.org/secure/Dashboard.jspa) in OSSRH section and ask admin to release it.
 
 If you did it before - just press release button and wait a few hours.
-![release](http://s43.radikal.ru/i099/1404/b7/5e13fceaa99a.png)
+![release](https://cloud.githubusercontent.com/assets/1004134/3003131/3ea83ab6-dd4c-11e3-85cb-6bf8502c61c1.png)
