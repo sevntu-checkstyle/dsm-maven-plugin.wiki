@@ -1,5 +1,6 @@
 Sometimes you may need to sign your artefact with GPG (we have to sign it to upload artifact to central).
-Before you will be able to use GPG you should do following steps to config your system (I use Kubuntu 13.10)
+Before you will be able to use GPG you should do following steps to config your system (I use Kubuntu 13.10).
+Source of wisdom - [here](http://central.sonatype.org/pages/working-with-pgp-signatures.html). 
 
 1) install gpg :
 
