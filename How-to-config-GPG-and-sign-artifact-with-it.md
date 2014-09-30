@@ -6,7 +6,7 @@ Source of wisdom - [here](http://central.sonatype.org/pages/working-with-pgp-sig
 
 `$sudo apt-get install gnupg`
 
-2) Create key:
+2) Create key (even we created it already, if your system does not have it, you could re-create it):
 
 `$gpg --gen-key`
 
