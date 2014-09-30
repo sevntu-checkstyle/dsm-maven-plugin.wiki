@@ -61,7 +61,7 @@ After it has been finished in target folder you can find pom, jars and sign file
 Now you should create bundle:
 
 ```
-jar -cvf dsm-maven-plugin-bundle.jar dsm-maven-plugin-2.1.pom dsm-maven-plugin-2.1.pom.asc dsm-maven-plugin-2.1.jar dsm-maven-plugin-2.1.jar.asc dsm-maven-plugin-2.1-javadoc.jar dsm-maven-plugin-2.1-javadoc.jar.asc dsm-maven-plugin-2.1-sources.jar dsm-maven-plugin-2.1-sources.jar.asc
+jar -cvf dsm-maven-plugin-bundle.jar dsm-maven-plugin-2.1.2.pom dsm-maven-plugin-2.1.2.pom.asc dsm-maven-plugin-2.1.2.jar dsm-maven-plugin-2.1.2.jar.asc dsm-maven-plugin-2.1.2-javadoc.jar dsm-maven-plugin-2.1.2-javadoc.jar.asc dsm-maven-plugin-2.1.2-sources.jar dsm-maven-plugin-2.1.2-sources.jar.asc
 ```
 
 Now you can upload it to central. For this go to [Sonytype OSS](https://oss.sonatype.org/)
