@@ -6,7 +6,7 @@ Source of wisdom - [here](http://central.sonatype.org/pages/working-with-pgp-sig
 
 `$sudo apt-get install gnupg`
 
-2) Create key (even we created it already, if your system does not have it, you could re-create it):
+2) Create key (!!!!Key is already generated take it from mail!!!!, creation of new does with same or different credentials does not hurt, but what a reason to make a lot of public keys ?):
 
 `$gpg --gen-key`
 
@@ -29,19 +29,19 @@ Output of this command should be similar to:
 
 ```
 $gpg --list-key
-/home/sabaka/.gnupg/pubring.gpg
+/home/rivanov/.gnupg/pubring.gpg
 -------------------------------
-pub   2048R/09CB6FEF 2014-03-30
-uid                  Sevntu Checkstyle <sevntu.checkstyle@gmail.com>
-sub   2048R/56400CF6 2014-03-30
+pub   2048R/0716182A 2014-09-30
+uid                  sevntu checkstyle <sevntu.checkstyle@gmail.com>
+sub   2048R/2A29D8CE 2014-09-30
 ```
 4) Now you can upload your key to keyserver
 
-`$ gpg --keyserver hkp://pool.sks-keyservers.net --send-keys 09CB6FEF`
+`$ gpg --keyserver hkp://pool.sks-keyservers.net --send-keys 0716182A`
 
 Pay attention on the last argument - you have to get it from list-key output. It's short stamp of public key.
 
-Congradulate. You've just finished with configuration.
+Congratulation. You've just finished with configuration.
 Now you can sign you artifact manually or with maven plugin.
 
 1. Manually:
