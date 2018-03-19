@@ -55,7 +55,7 @@ In You may do some tests. For this you should add
 
 to your project pom.xml. Also add section with plugin (version should be current snapshot).
 
-3) After you tested plugin you may do stable release and push it to central.
+After you tested plugin you may do stable release and push it to central.
 
 Run 
 
