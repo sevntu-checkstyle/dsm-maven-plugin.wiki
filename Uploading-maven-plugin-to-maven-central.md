@@ -37,6 +37,7 @@ your snapshot will be placed in repository.
 Login to https://oss.sonatype.org/#stagingRepositories
 Find in list of bundles (it almost always at the most bottom), your package, "Close" it, and then after operation is done, press "Release".
 Wait for some time 10min - 2 hours to let artifact appear on maven central.
+Recheck http://repo1.maven.org/maven2/com/github/sevntu-checkstyle/dsm-maven-plugin/
 
 =================================
 
